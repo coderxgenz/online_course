@@ -5,7 +5,6 @@ import { useAdminContext } from "../layout";
 export default function AdminBanner() {
   const { data, loadAllData } = useAdminContext();
   const { banners } = data;
-
   const [selectedBanner, setSelectedBanner] = useState(null);
   const [bannerForm, setBannerForm] = useState({
     title: "", subtitle: "", sale_price: "", original_price: "",
